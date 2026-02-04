@@ -98,3 +98,4 @@ CEO panel:
 
 Sertifikat:
 - Test yakunida Mini App natija sahifasida **"Sertifikatni botga yuborish"** tugmasi bor — bosilganda sertifikat PDF bot chatiga yuboriladi.
+# msr
