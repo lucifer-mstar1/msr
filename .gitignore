@@ -1,29 +1,6 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-dist/
-build/
-
-# Virtual envs
 .venv/
-venv/
-.envrc/
-
-# Secrets
 .env
-*.pem
-*.key
-
-# DB / local artifacts
+__pycache__/
+*.pyc
 *.db
 *.sqlite*
-*.log
-
-# OS/IDE
-.DS_Store
-.vscode/
-.idea/
